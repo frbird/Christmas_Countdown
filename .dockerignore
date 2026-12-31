@@ -1,8 +1,8 @@
 README.md
-countdown.py
 .git
 .gitignore
 Dockerfile
 docker-compose.yml
 .dockerignore
+.DS_Store
 

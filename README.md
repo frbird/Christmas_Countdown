@@ -87,7 +87,6 @@ The workflow file is located at `.github/workflows/build.yml` and:
 ```
 Christmas_Countdown/
 ├── countdown_website.html    # Main HTML file with countdown functionality
-├── countdown.py               # Python countdown script (separate utility)
 ├── configure_pi.md            # Raspberry Pi setup instructions
 ├── Dockerfile                 # Docker container configuration
 ├── docker-compose.yml         # Docker Compose configuration
@@ -97,8 +96,7 @@ Christmas_Countdown/
 │   └── workflows/
 │       └── build.yml          # GitHub Actions workflow for building container
 ├── fonts/
-│   ├── digital-7/            # Digital clock font family
-│   └── ds_digital/           # DS Digital font (used in the countdown)
+│   └── ds_digital/           # DS Digital font used by the countdown
 └── images/
     └── IMG_0534.png          # Festive background image with Christmas lights
 ```
