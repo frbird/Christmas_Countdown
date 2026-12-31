@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Christmas countdown timer displaying days, hours, minutes, and seconds until December 25th">
+    <title>Countdown to Christmas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="stage">
+        <div id="countdown" class="countdown" role="main" aria-label="Christmas countdown timer">
+            <div class="countdown-container">
+                <div id="days" class="time-unit" aria-label="Days remaining">
+                    <div class="time-value" aria-live="polite"></div>
+                </div>
+                <div id="hours" class="time-unit" aria-label="Hours remaining">
+                    <div class="time-value" aria-live="polite"></div>
+                </div>
+                <div id="minutes" class="time-unit" aria-label="Minutes remaining">
+                    <div class="time-value" aria-live="polite"></div>
+                </div>
+                <div id="seconds" class="time-unit" aria-label="Seconds remaining">
+                    <div class="time-value" aria-live="polite"></div>
+                </div>
+                <div id="christmas-message" class="christmas-message" aria-live="polite"></div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
